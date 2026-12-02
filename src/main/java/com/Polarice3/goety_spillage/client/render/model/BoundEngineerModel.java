@@ -151,7 +151,9 @@ public class BoundEngineerModel<T extends Entity> extends EngineerModel<T> imple
 
     @Override
     public void translateToLeg(ModelPart modelPart, PoseStack poseStack) {
+        this.all.translateAndRotate(poseStack);
         modelPart.translateAndRotate(poseStack);
+        poseStack.scale(1.05F, 1.05F, 1.05F);
     }
 
     @Override
