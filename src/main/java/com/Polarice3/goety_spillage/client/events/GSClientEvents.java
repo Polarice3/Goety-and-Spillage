@@ -1,10 +1,10 @@
 package com.Polarice3.goety_spillage.client.events;
 
-import com.Polarice3.Goety.init.ModKeybindings;
 import com.Polarice3.goety_spillage.GoetySpillage;
 import com.Polarice3.goety_spillage.common.capabilities.spillage.SpillageCapHelper;
 import com.Polarice3.goety_spillage.common.network.GSNetwork;
 import com.Polarice3.goety_spillage.common.network.client.CFreakyRobePacket;
+import com.Polarice3.goety_spillage.init.GSKeybindings;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.player.AbstractClientPlayer;
@@ -104,7 +104,7 @@ public class GSClientEvents {
     public static void KeyInputs(InputEvent.Key event) {
         Minecraft MINECRAFT = Minecraft.getInstance();
 
-        if (ModKeybindings.keyBindings[3].isDown() && MINECRAFT.isWindowActive()){
+        if (GSKeybindings.useFreakyRobes() != null && GSKeybindings.useFreakyRobes().isDown() && MINECRAFT.isWindowActive()){
             GSNetwork.INSTANCE.send(PacketDistributor.SERVER.noArg(), new CFreakyRobePacket());
         }
     }

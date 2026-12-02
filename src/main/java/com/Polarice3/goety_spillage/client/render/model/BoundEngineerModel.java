@@ -1,14 +1,13 @@
 package com.Polarice3.goety_spillage.client.render.model;
 
 import com.Polarice3.Goety.client.render.layer.HierarchicalArmor;
+import com.Polarice3.goety_spillage.common.entities.ally.illager.EngineerServant;
 import com.Polarice3.goety_spillage.common.entities.ally.undead.bound.BoundEngineer;
 import com.google.common.collect.ImmutableList;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.yellowbrossproductions.illageandspillage.client.model.EngineerModel;
 import com.yellowbrossproductions.illageandspillage.client.model.animation.EngineerAnimation;
-import com.yellowbrossproductions.illageandspillage.entities.EngineerEntity;
 import net.minecraft.client.model.geom.ModelPart;
-import net.minecraft.tags.ItemTags;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -83,7 +82,7 @@ public class BoundEngineerModel<T extends Entity> extends EngineerModel<T> imple
                 this.left_leg.yRot = 0.0F;
                 this.left_leg.zRot = 0.0F;
             }
-        } else if (entity instanceof EngineerEntity engineer) {
+        } else if (entity instanceof EngineerServant engineer) {
             this.animate(engineer.getAnimationState("throw"), EngineerAnimation.THROW, ageInTicks, engineer.getAnimationSpeed());
             this.animate(engineer.getAnimationState("repair"), EngineerAnimation.REPAIR, ageInTicks, engineer.getAnimationSpeed());
             Calendar calendar = Calendar.getInstance();

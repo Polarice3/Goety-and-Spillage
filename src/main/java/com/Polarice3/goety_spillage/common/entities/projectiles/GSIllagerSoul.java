@@ -38,6 +38,7 @@ public class GSIllagerSoul extends Owned implements IAttackMyOwner {
     double targetX;
     double targetY;
     double targetZ;
+    public float radius = 2.0F;
     private int chargeTime;
     private int oldSwell;
     private int swell;
@@ -71,6 +72,14 @@ public class GSIllagerSoul extends Owned implements IAttackMyOwner {
         return false;
     }
 
+    public void setRadius(float radius) {
+        this.radius = radius;
+    }
+
+    public float getRadius() {
+        return this.radius;
+    }
+
     public void tick() {
         this.noPhysics = true;
         boolean loot = CuriosFinder.hasWanting(this.getTrueOwner());
@@ -102,7 +111,7 @@ public class GSIllagerSoul extends Owned implements IAttackMyOwner {
 
             if (this.getX() - this.targetX < 1.0 && this.getX() - this.targetX > -1.0 && this.getY() - this.targetY < 1.0 && this.getY() - this.targetY > -1.0 && this.getZ() - this.targetZ < 1.0 && this.getZ() - this.targetZ > -1.0 || this.chargeTime > 60) {
                 if (!this.level.isClientSide) {
-                    ExplosionUtil.lootExplode(this.level, this, this.getX(), this.getY(), this.getZ(), 2.0F, false, Explosion.BlockInteraction.KEEP, lootMode);
+                    ExplosionUtil.lootExplode(this.level, this, this.getX(), this.getY(), this.getZ(), this.getRadius(), false, Explosion.BlockInteraction.KEEP, lootMode);
                 }
 
                 this.kill();
@@ -116,7 +125,7 @@ public class GSIllagerSoul extends Owned implements IAttackMyOwner {
 
         if (this.tickCount > 140) {
             if (!this.level.isClientSide) {
-                ExplosionUtil.lootExplode(this.level, this, this.getX(), this.getY(), this.getZ(), 2.0F, false, Explosion.BlockInteraction.KEEP, lootMode);
+                ExplosionUtil.lootExplode(this.level, this, this.getX(), this.getY(), this.getZ(), this.getRadius(), false, Explosion.BlockInteraction.KEEP, lootMode);
             }
 
             this.kill();

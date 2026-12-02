@@ -27,6 +27,7 @@
 
   "entity.goety_spillage.dark_cloud_effect": "Dark Cloud Effect",
   "entity.goety_spillage.igniter_servant": "Igniter Servant",
+  "entity.goety_spillage.engineer_servant": "Engineer Servant",
   "entity.goety_spillage.bound_engineer": "Bound Engineer",
   "entity.goety_spillage.chagrin_sentry": "Chagrin Sentry",
   "entity.goety_spillage.hinder": "Hinder",
@@ -62,6 +63,7 @@
   "item.goety_spillage.bound_freakager_spawn_egg": "Bound Freakager Spawn Egg",
   "item.goety_spillage.igniter_servant_spawn_egg": "Igniter Servant Spawn Egg",
   "item.goety_spillage.preserver_servant_spawn_egg": "Preserver Servant Spawn Egg",
+  "item.goety_spillage.engineer_servant_spawn_egg": "Engineer Servant Spawn Egg",
 
   "item.goety_spillage.freaky_hat": "Freaky Hat",
   "item.goety_spillage.freaky_robe": "Freaky Robe",
@@ -96,6 +98,9 @@
   "info.goety_spillage.freaky_robe_axe": "Iron Axes can be thrown.",
 
   "info.goety_spillage.freaky_simp": "<%s> HEY EVERYONE %s IS A SIMP",
+
+  "key.goety_spillage.category": "Goety & Spillage",
+  "key.goety_spillage.freaky": "Use Freaky Robe",
 
   "death.attack.goety_spillage.frickYou": "'frick you' - %2$s",
   "death.attack.goety_spillage.frickYou.player": "'frick you' - %2$s"

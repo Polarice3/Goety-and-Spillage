@@ -1,0 +1,7 @@
+{
+  "name": "Crafts",
+  "description": "More illagers? More crafting!",
+  "icon": "goety_spillage:engineer_mallet",
+  "parent": "goety:spillage",
+  "sortnum": 1
+}

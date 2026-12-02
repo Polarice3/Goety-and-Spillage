@@ -33,7 +33,7 @@
   "entity.goety_spillage.eyesore": "アイソアー",
   "entity.goety_spillage.funnybone": "ファニーボーン",
   "entity.goety_spillage.soul_beam": "ソウルビーム",
-  "entity.goety_spillage.skull_bomb": "骸骨爆弾",
+  "entity.goety_spillage.skull_bomb": "スカル爆弾",
   "entity.goety_spillage.pumpkin_bomb": "カボチャ爆弾",
   "entity.goety_spillage.thrown_axe": "投げられた斧",
   "entity.goety_spillage.freaky_scythe": "気まぐれな鎌",
@@ -50,7 +50,7 @@
   "item.goety_spillage.mutated_flesh": "変異した肉",
 
   "item.goety_spillage.pumpkin_bomb": "カボチャ爆弾",
-  "item.goety_spillage.skull_bomb": "骸骨爆弾",
+  "item.goety_spillage.skull_bomb": "スカル爆弾",
 
   "item.goety_spillage.mutation_potion": "突然変異のポーション",
   "item.goety_spillage.engineer_mallet": "エンジニアのトンカチ",
@@ -62,28 +62,28 @@
   "item.goety_spillage.requiem_focus": "レクイエムのフォーカス",
   "item.goety_spillage.requiem_focus.info": "術者の周囲にイリジャーソウルを召喚し、爆発する前にターゲットに突撃します。",
   "item.goety_spillage.soul_beam_focus": "ソウルビームのフォーカス",
-  "item.goety_spillage.soul_beam_focus.info": "ソウルビームを放ち、一定の魔法ダメージを与える。",
+  "item.goety_spillage.soul_beam_focus.info": "ソウルビームを放ち、一定の魔法ダメージを与えます。",
 
   "itemGroup.goety_spillage": "Goety & Spillage",
 
   "info.goety_spillage.freaky_hat": "ラグノに乗っている間、受けるダメージを半減します。",
   "info.goety_spillage.freaky_hat_axe": "鉄の斧を耐久力を消費して投げることができます。",
-  "info.goety_spillage.freaky_robe_power": "%sを押すと奇抜な能力は発動します。",
+  "info.goety_spillage.freaky_robe_power": "%sを押すと奇抜な能力が発動します。",
   "info.goety_spillage.freaky_robe_axe": "鉄の斧を投げることができます。",
   "advancements.goety_spillage.summon_zombie_absorber.title": "マイティ・グレイシャー",
   "advancements.goety_spillage.summon_zombie_absorber.description": "ゾンビアブソーバーを召喚する",
-  "entity.goety_spillage.zombie_absorber": "ゾンビアブソーバー",
-  "item.goety_spillage.zombie_absorber_spawn_egg": "ゾンビアブソーバーのスポーンエッグ",
+  "entity.goety_spillage.zombie_absorber": "ゾンビアブソーバーの従者",
+  "item.goety_spillage.zombie_absorber_spawn_egg": "ゾンビアブソーバーの従者のスポーンエッグ",
   "item.goety_spillage.chagrin_package": "セントリーのパッケージ",
   "item.goety_spillage.hinder_package": "ヒンダーのパッケージ",
   "item.goety_spillage.factory_package": "ファクトリーのパッケージ",
   "item.goety_spillage.ragno_servant_spawn_egg": "ラグノの従者のスポーンエッグ",
   "advancements.goety_spillage.craft_freaky_robe.title": "Time to Get \uD835\uDCD5\uD835\uDCFB\uD835\uDCEE\uD835\uDCEA\uD835\uDCF4\uD835\uDD02",
-  "advancements.goety_spillage.craft_freaky_robe.description": "フリーケイジャーのローブを作成します。これにより、着用者はフリーケイジャーの攻撃を一部模倣できます！",
+  "advancements.goety_spillage.craft_freaky_robe.description": "フリーケイジャーのローブを作成します。これにより、着用者はフリーケイジャーの攻撃を一部模倣できます",
   "advancements.goety_spillage.obtain_mutated_flesh.title": "空想は決して満たされることはありません！",
   "advancements.goety_spillage.obtain_mutated_flesh.description": "ラグノが落とす変異肉を入手する。",
   "advancements.goety_spillage.summon_bound_freakager.title": "新しい経営方針",
-  "advancements.goety_spillage.summon_bound_freakager.description": "縛られたフリーカジャーを召喚します。",
+  "advancements.goety_spillage.summon_bound_freakager.description": "縛られたフリーケイジャーを召喚します。",
   "effect.illageandspillage.disability": "無力化",
   "effect.illageandspillage.preserved": "保存",
   "entity.goety_spillage.igniter_servant": "イグナイターの従者",
@@ -94,5 +94,11 @@
   "info.goety_spillage.freaky_simp": "<%s> みんな、%s はシンプだよ",
   "death.attack.goety_spillage.frickYou": "'フリックユー' - %2$s",
   "death.attack.goety_spillage.frickYou.player": "'フリックユー' - %2$s",
-  "item.goety_spillage.crocofang_servant_spawn_egg": "クロコファングのスポーンエッグ"
+  "item.goety_spillage.crocofang_servant_spawn_egg": "クロコファングのスポーンエッグ",
+
+  "entity.goety_spillage.engineer_servant": "エンジニアの従者",
+  "key.goety_spillage.category": "Goety & Spillage",
+  "key.goety_spillage.freaky": "気まぐれなローブを使う",
+  "item.goety_spillage.engineer_servant_spawn_egg": "エンジニアの従者のスポーンエッグ"
+
 }

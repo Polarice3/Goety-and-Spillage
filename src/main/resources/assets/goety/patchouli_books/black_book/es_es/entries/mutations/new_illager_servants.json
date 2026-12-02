@@ -1,0 +1,42 @@
+{
+  "name": "Mas sirvientes Illager",
+  "icon": "goety:magic_emerald",
+  "category": "goety:spillage/mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Mas variantes de Illagers se encontraron ultimamente, quizas tus Illagers pueden entrenar para convertirse en uno de ellos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mas informacion en los sirvientes Illager se pueden encontrar $(l:goety:mutations/illager_servants)aqui$() "
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_spillage:igniter_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Estos Illagers de mecha corta van a quemar a sus enemigos hasta las cenizas con bolas de fuego, o apagar fuegos de sus aliados y amos con bolas de nieve"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_spillage:preserver_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Te las apaÃ±aste para hacer que un Illager se entrene en uno de estos, un rol muy protector sobre otros Illagers con armadura de paja.. aunque sea muy humillante en la sociedad de Illagers"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_spillage:engineer_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La ingenieria no es que sea un campo facil de entrar, con la cantidad de inteligencia y financia para hacer un ingeniero Illager. Con su diploma y alta educacion, sus varias maquinas te pueden ayudar en tus ambiciones."
+    }
+  ]
+}

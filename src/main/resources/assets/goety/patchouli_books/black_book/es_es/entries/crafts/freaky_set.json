@@ -1,0 +1,31 @@
+{
+  "name": "Set Inusual",
+  "icon": "goety_spillage:freaky_robe",
+  "category": "goety:spillage/crafts",
+  "advancement": "goety_spillage:obtain_bag_of_horrors",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La bolsa de Horrores te ha hecho sentir un poco.. inusual. Asi que, como cualquier ser racional, decidiste replicar las vestimentas del mago inusual y llevarlas"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_spillage:freaky_robe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_spillage:freaky_hat"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La tunica no solo te hace ver inusual, pero tambien te permite utilizar la bolsa de horrores sin tener que sujetarla (al presionar el boton de tunica inusual), pero tambien te hace un maestro de tirar hachas de hierro (y solo las de hierro lastimosamente). Cuando estas debajo de la mitad de tu vida y estas manteniendo dos hachas en tus dos manos, utilizando la habilidad de la tunica te dara la posibilidad de tirar una lluvia de hachas delante tuya"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "EL gorro no solo te hace elegante, tambien hace que tu hacha de hierro no se gaste cuando la tiras, solo perdiendo durabilidad. Si de alguna forma estas montando un Ragno, el daÃ±o inflijido a ti es reducido, siempre que no este aturdido."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_spillage:freaky_robe": 1
+  }
+}

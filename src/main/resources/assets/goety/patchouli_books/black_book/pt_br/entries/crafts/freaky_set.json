@@ -1,12 +1,12 @@
 {
-  "name": "Conjunto Bizarro",
+  "name": "Conjunto Assustador",
   "icon": "goety_spillage:freaky_robe",
   "category": "goety:spillage/crafts",
   "advancement": "goety_spillage:obtain_bag_of_horrors",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "O Saco dos Horrores fez-te sentir um pouco... estranho. Por isso, como qualquer ser racional, decidiste replicar as vestes do Bruxo Assustador e usá-las."
+      "text": "O Saco de Horrores fez você se sentir um pouco... assustador. Então, como qualquer ser racional, você decidiu replicar as conjuntos assustador e usá-las."
     },
     {
       "type": "goety:ritual",
@@ -18,11 +18,11 @@
     },
     {
       "type": "patchouli:text",
-      "text": "As vestes não só te fazem parecer bizarro, como também te permitem usar o Saco dos Horrores sem precisar de o segurar (ao pressionar a mesma tecla que abre o menu de poções da Túnica da Bruxa), e ainda te tornam proficiente no lançamento de Machados de Ferro (apenas machados de ferro, infelizmente não outros tipos). Quando estiveres com menos de metade da vida máxima e com machados em ambas as mãos, usar a habilidade da túnica dar-te-á a oportunidade de lançar uma chuva de machados à tua frente."
+      "text": "As conjuntos não apenas fazem você parecer esquisito, mas também permitem que você use o Saco de Horrores sem precisar segurá-lo (pressionando a tecla 'Usar Veste Esquisita'), e também o tornam proficiente em arremessar Machados de Ferro (e apenas Machados de Ferro, e não outros tipos, infelizmente). Quando você estiver com menos da metade da vida máxima e segurando dois machados nas duas mãos, usar a habilidade da veste lhe dará a chance de arremessar uma barragem de machados à sua frente."
     },
     {
       "type": "patchouli:text",
-      "text": "O chapéu não só é elegante, como também faz com que o teu Machado de Ferro não seja consumido quando lançado, perdendo apenas durabilidade. Além disso, se por acaso montares um Ragno, o dano que sofreres será reduzido para metade."
+      "text": "O chapéu não é apenas estiloso, mas seu Machado de Ferro não é consumido ao ser arremessado, perdendo apenas durabilidade. Além disso, se você de alguma forma montou um Ragno, o dano sofrido por você é reduzido, desde que ele não esteja atordoado."
     }
   ],
   "extra_recipe_mappings": {

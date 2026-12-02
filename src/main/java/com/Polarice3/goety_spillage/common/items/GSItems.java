@@ -71,6 +71,6 @@ public class GSItems {
             () -> new ServantSpawnEggItem(GSEntityTypes.IGNITER_SERVANT, 0x1f1f1f, 0x9e6500, ServantSpawnEggs.egg()));
     public static final RegistryObject<ServantSpawnEggItem> PRESERVER_SERVANT_SPAWN_EGG = ITEMS.register("preserver_servant_spawn_egg",
             () -> new ServantSpawnEggItem(GSEntityTypes.PRESERVER_SERVANT, 0xac8d08, 0xa4512b, ServantSpawnEggs.egg()));
-    /*public static final RegistryObject<ServantSpawnEggItem> ENGINEER_SERVANT_SPAWN_EGG = ITEMS.register("engineer_servant_spawn_egg",
-            () -> new ServantSpawnEggItem(GSEntityTypes.ENGINEER_SERVANT, 0xffe472, 0x321111, ServantSpawnEggs.egg()));*/
+    public static final RegistryObject<ServantSpawnEggItem> ENGINEER_SERVANT_SPAWN_EGG = ITEMS.register("engineer_servant_spawn_egg",
+            () -> new ServantSpawnEggItem(GSEntityTypes.ENGINEER_SERVANT, 0xffe472, 0x321111, ServantSpawnEggs.egg()));
 }

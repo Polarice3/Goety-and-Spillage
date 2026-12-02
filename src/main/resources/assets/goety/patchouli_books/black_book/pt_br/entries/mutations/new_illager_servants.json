@@ -5,7 +5,7 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Novas variantes de Illagers foram avistadas recentemente. Talvez seus Illagers possam treinar para se tornar um deles."
+      "text": "Mais variantes de Illager foram avistadas ultimamente, talvez seus Illagers possam treinar para se tornar uma delas."
     },
     {
       "type": "patchouli:text",
@@ -18,7 +18,7 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Estes Illagers irritadiços podem tanto carbonizar inimigos com bolas de fogo ardentes quanto extinguir chamas em aliados e mestres com bolas de neve."
+      "text": "Estes Illagers de temperamento quente queimarão seus inimigos até ficarem crocantes com bolas de fogo flamejantes, ou apagarão chamas em seus aliados e mestre com bolas de neve."
     },
     {
       "type": "patchouli:entity",
@@ -27,7 +27,16 @@
     },
     {
       "type": "patchouli:text",
-      "text": "Você conseguiu treinar um Illager nesta função útil, que protege outros Illagers com uma armadura de feno... embora seja considerado bastante humilhante na sociedade Illager."
+      "text": "Você conseguiu fazer um Illager treinar para se tornar um destes, um papel muito útil protegendo outros Illagers com uma armadura de feno... mas muito humilhante na sociedade Illager."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_spillage:engineer_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Engenharia não é um campo fácil de entrar, dada a quantidade de inteligência e finanças necessárias para fazer um Illager adequado. Com seu diploma e alta educação, porém, suas muitas máquinas podem ajudar massivamente com suas ambições."
     }
   ]
 }

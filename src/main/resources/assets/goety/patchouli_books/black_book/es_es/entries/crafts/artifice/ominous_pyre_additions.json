@@ -1,0 +1,30 @@
+{
+  "name": "Adiciones a la Pira Ominuosa",
+  "icon": "goety:ominous_pyre",
+  "category": "goety:spillage/crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con los nuevos Illagers, deberas construir nuevos campos de entrenamiento"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mas informacion sobre la Pira Ominuosa $(l:goety:crafts/artifice/ominous_pyre)aqui$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Encendedores Sirvientes",
+      "text": "Requiere: $(li)Neollager $(li)32 Bloques de Magma  $(li)16 Bloques de Nieve $(li)1 Mesa de Crafteo $(li)2 Blocks of Iron $(li)4 Bloques de Carbon $(li)4 Bloques de Redstone $(li)64 Rocas"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sirviente Preservante",
+      "text": "Requiere: $(li)Neollager $(li)64 Bloques de Paja $(li)16 Pistones $(li)16 Barriles"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sirvientes Ingenieros",
+      "text": "$(o)Nota: Varias urnas se quitaran a la hora de entrenarlo, ademas deben tener esmeraldas$()$(br)Requiere: $(li)Neollager $(li)32 Librerias / poder de encantamiento $(li)16 Bloques de Redstone $(li)8 Urnas Llenas $(li)4 Dispensadores $(li)4 Soportes para Pociones $(li)4 Comparadores $(li)1 Mesa de Crafteo"
+    }
+  ]
+}

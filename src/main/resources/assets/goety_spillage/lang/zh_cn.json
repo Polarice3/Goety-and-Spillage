@@ -96,5 +96,9 @@
   "advancements.goety_spillage.summon_bound_freakager.title": "Under New Management",
   "advancements.goety_spillage.summon_bound_freakager.description": "Summon a Bound Freakager.",
   "item.goety_spillage.misconducted_soul": "渎犊之魂",
-  "item.goety_spillage.crocofang_servant_spawn_egg": "鳄牙兽刷怪蛋"
+  "item.goety_spillage.crocofang_servant_spawn_egg": "鳄牙兽刷怪蛋",
+  "entity.goety_spillage.engineer_servant": "工程师仆从",
+  "key.goety_spillage.category": "诡厄溢出",
+  "key.goety_spillage.freaky": "使用怪异法袍",
+  "item.goety_spillage.engineer_servant_spawn_egg": "工程师仆从刷怪蛋"
 }

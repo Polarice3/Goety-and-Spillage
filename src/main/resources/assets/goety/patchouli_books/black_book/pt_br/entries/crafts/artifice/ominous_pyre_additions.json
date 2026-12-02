@@ -1,11 +1,11 @@
 {
-  "name": "Adições à Pira Sinistra",
+  "name": "Adições da Pira Sinistra",
   "icon": "goety:ominous_pyre",
   "category": "goety:spillage/crafts/artifice",
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Com novos Illagers surgindo, novos campos de treinamento devem ser construídos."
+      "text": "Com novos Illagers surgindo, novos campos de treinamento devem ser criados."
     },
     {
       "type": "patchouli:text",
@@ -14,12 +14,17 @@
     {
       "type": "patchouli:text",
       "title": "Servos Acendedores",
-      "text": "Requisitos: $(li)Neollager $(li)32 Blocos de Magma $(li)16 Blocos de Neve $(li)1 Mesa de Trabalho $(li)2 Blocos de Ferro $(li)4 Blocos de Carvão $(li)4 Blocos de Redstone $(li)64 Pedregulhos"
+      "text": "Requisitos: $(li)Neollager $(li)32 Blocos de Magma $(li)16 Blocos de Neve $(li)1 Mesa de Trabalho $(li)2 Blocos de Ferro $(li)4 Blocos de Carvão $(li)4 Blocos de Redstone $(li)64 Pedregulho"
     },
     {
       "type": "patchouli:text",
-      "title": "Servos Preservador",
+      "title": "Servos Conservadores",
       "text": "Requisitos: $(li)Neollager $(li)64 Blocos de Feno $(li)16 Blocos de Pistão $(li)16 Barris"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Servos Engenheiros",
+      "text": "$(o)Nota: Várias Urnas de Esconderijo serão removidas após a conclusão do treinamento e tais urnas devem conter Esmeraldas$()$(br)Requisitos: $(li)Neollager $(li)32 Estantes de Livros/Poder de Encantamento $(li)16 Blocos de Redstone $(li)8 Urnas de Esconderijo Cheias $(li)4 Ejetores $(li)4 Suportes de Poção $(li)4 Comparadores $(li)1 Mesa de Trabalho"
     }
   ]
 }

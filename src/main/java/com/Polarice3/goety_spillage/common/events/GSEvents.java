@@ -1,6 +1,7 @@
 package com.Polarice3.goety_spillage.common.events;
 
 import com.Polarice3.Goety.api.entities.ally.illager.IllagerType;
+import com.Polarice3.Goety.common.entities.ally.illager.AbstractIllagerServant;
 import com.Polarice3.Goety.common.entities.ally.illager.raider.Prisoner;
 import com.Polarice3.Goety.common.entities.neutral.AbstractHauntedArmor;
 import com.Polarice3.Goety.common.entities.neutral.Owned;
@@ -14,6 +15,7 @@ import com.Polarice3.goety_spillage.common.capabilities.spillage.SpillageCapHelp
 import com.Polarice3.goety_spillage.common.capabilities.spillage.SpillageProvider;
 import com.Polarice3.goety_spillage.common.entities.GSEntityTypes;
 import com.Polarice3.goety_spillage.common.entities.IAttackMyOwner;
+import com.Polarice3.goety_spillage.common.entities.ally.illager.EngineerServant;
 import com.Polarice3.goety_spillage.common.entities.ally.illager.PreserverServant;
 import com.Polarice3.goety_spillage.common.entities.ally.illager.RagnoServant;
 import com.Polarice3.goety_spillage.common.entities.ally.undead.zombie.ZombieAbsorber;
@@ -186,6 +188,17 @@ public class GSEvents {
     }
 
     @SubscribeEvent
+    public static void PostConvertEvents(LivingConversionEvent.Post event) {
+        if (event.getOutcome() instanceof EngineerServant engineer) {
+            if (!engineer.level.isClientSide) {
+                if (event.getEntity() instanceof AbstractIllagerServant servant) {
+                    EngineerServant.removeStashUrn(engineer.level, servant.getTrainPos().orElse(engineer.blockPosition()));
+                }
+            }
+        }
+    }
+
+    @SubscribeEvent
     public static void DeathEvents(LivingDeathEvent event){
         SpillageCapHelper.setCasting(event.getEntity(), false);
     }
@@ -242,7 +255,6 @@ public class GSEvents {
                         event.getItemStack().shrink(1);
                         event.setCanceled(true);
                         event.setCancellationResult(InteractionResult.SUCCESS);
-                        event.getItemStack().shrink(1);
                         VillagerVictim victim = new VillagerVictim(GSEntityTypes.VILLAGER_VICTIM.get(), event.getLevel());
                         victim.copyPosition(villager);
                         victim.setYRot(villager.getYRot());

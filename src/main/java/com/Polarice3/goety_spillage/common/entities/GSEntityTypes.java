@@ -36,7 +36,6 @@ public class GSEntityTypes {
 
     public static final RegistryObject<EntityType<EngineerServant>> ENGINEER_SERVANT = register("engineer_servant",
             EntityType.Builder.of(EngineerServant::new, MobCategory.MONSTER)
-                    .noSummon() //TEMP
                     .sized(0.6F, 1.95F));
 
     public static final RegistryObject<EntityType<BoundEngineer>> BOUND_ENGINEER = register("bound_engineer",

@@ -28,6 +28,15 @@
     {
       "type": "patchouli:text",
       "text": "You've managed to get an Illager to train into one of these, a very useful role protecting other Illagers with an armor of hay... but very humiliating in Illager society."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_spillage:engineer_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Engineering isn't an easy field to enter, with the amount of brainpower and finance needing to make a proper one out of an Illager. With their degree and high education, however, their many machines can massively help you with your ambitions."
     }
   ]
 }

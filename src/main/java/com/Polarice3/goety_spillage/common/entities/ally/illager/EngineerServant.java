@@ -1,5 +1,7 @@
 package com.Polarice3.goety_spillage.common.entities.ally.illager;
 
+import com.Polarice3.Goety.common.blocks.ModBlocks;
+import com.Polarice3.Goety.common.blocks.entities.UrnBlockEntity;
 import com.Polarice3.Goety.common.entities.ai.AvoidTargetGoal;
 import com.Polarice3.Goety.common.entities.ally.illager.AbstractIllagerServant;
 import com.Polarice3.Goety.common.entities.ally.illager.raider.RaiderServant;
@@ -13,6 +15,7 @@ import com.Polarice3.goety_spillage.config.GSAttributesConfig;
 import com.Polarice3.goety_spillage.util.GSMobUtil;
 import com.yellowbrossproductions.illageandspillage.client.model.animation.ICanBeAnimated;
 import com.yellowbrossproductions.illageandspillage.util.IllageAndSpillageSoundEvents;
+import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
@@ -30,9 +33,16 @@ import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.gameevent.GameEvent;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.pathfinder.Path;
 import org.jetbrains.annotations.Nullable;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 public class EngineerServant extends AbstractIllagerServant implements ICanBeAnimated {
@@ -156,6 +166,40 @@ public class EngineerServant extends AbstractIllagerServant implements ICanBeAni
             return this.throwAnimationState;
         } else {
             return Objects.equals(input, "repair") ? this.repairAnimationState : new AnimationState();
+        }
+    }
+
+    public static void removeStashUrn(Level level, BlockPos blockPos) {
+        List<BlockPos> list = new ArrayList<>();
+        for(int i = -8; i <= 8; ++i) {
+            for(int j = -8; j <= 8; ++j) {
+                for(int k = -8; k <= 8; ++k) {
+                    BlockPos blockpos1 = blockPos.offset(i, j, k);
+                    BlockState blockstate = level.getBlockState(blockpos1);
+                    if (blockstate.is(ModBlocks.STASH_URN.get())) {
+                        list.add(blockpos1);
+                    }
+                }
+            }
+        }
+        if (!list.isEmpty()) {
+            int i = 0;
+            for (BlockPos removePos : list) {
+                if (level.getRandom().nextFloat() <= 0.95F && i < 8) {
+                    BlockEntity blockEntity = level.getBlockEntity(removePos);
+                    if (blockEntity instanceof UrnBlockEntity urnBlock) {
+                        urnBlock.getItems().clear();
+                    }
+                    FluidState fluidstate = level.getFluidState(removePos);
+                    BlockState blockstate = level.getBlockState(removePos);
+                    level.levelEvent(2001, removePos, Block.getId(blockstate));
+                    boolean flag = level.setBlock(removePos, fluidstate.createLegacyBlock(), 3, 512);
+                    if (flag) {
+                        level.gameEvent(GameEvent.BLOCK_DESTROY, removePos, GameEvent.Context.of(null, blockstate));
+                        ++i;
+                    }
+                }
+            }
         }
     }
 

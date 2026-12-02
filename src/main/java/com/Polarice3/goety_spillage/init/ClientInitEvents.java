@@ -22,6 +22,7 @@ public class ClientInitEvents {
     @SubscribeEvent
     public static void clientInit(FMLClientSetupEvent event){
         GSCuriosRenderer.register();
+        GSKeybindings.init();
     }
 
     @SubscribeEvent

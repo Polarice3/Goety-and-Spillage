@@ -20,6 +20,11 @@
       "type": "patchouli:text",
       "title": "Preserver Servants",
       "text": "Requirements: $(li)Neollager $(li)64 Hay Blocks $(li)16 Piston Blocks $(li)16 Barrels"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Engineer Servants",
+      "text": "$(o)Note: Several Stash Urns will be removed upon training completion and said Urns must have Emeralds in them$()$(br)Requirements: $(li)Neollager $(li)32 Bookshelves/Enchant Power $(li)16 Blocks of Redstone $(li)8 Filled Stash Urns $(li)4 Dispensers $(li)4 Brewing Stands $(li)4 Comparators $(li)1 Crafting Table"
     }
   ]
 }
